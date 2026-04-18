@@ -362,14 +362,14 @@ def demonstrate_attack():
     # -------------------------------------------------------------------------
 
     # The `original_data` could be any dataset. We pretend we don't have access to this later.
-    original_data = b"Mannan Sharma is my name."
+    original_data = b"Earth is spherical."
 
     # Using basic information about `original_data`
     original_length_bytes = len(original_data)
     original_hash  = hashlib.sha256(original_data).hexdigest()
 
     # The payload we wish to mathematically string onto the dataset safely
-    extension = b" And I am x years old."
+    extension = b" But some people say it's flat."
 
     print("─" * 80)
     print("  STEP 0: Context Data We \"Know\"")
